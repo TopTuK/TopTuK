@@ -1,0 +1,92 @@
+{
+  "banner": {
+    "en": {
+      "name": "Sergey Sidorov",
+      "tagline": "Project & Product Manager who ships software"
+    },
+    "ru": {
+      "name": "Сергей Сидоров",
+      "tagline": "Управляю проектами и сам создаю продукты"
+    }
+  },
+  "cards": [
+    {
+      "id": "leanforge-lms",
+      "accent": "#e6c79a",
+      "tech": [".NET", "Vue", "PostgreSQL"],
+      "en": {
+        "title": "LeanForge LMS",
+        "text": "Open-source learning platform. My own online school runs on it."
+      },
+      "ru": {
+        "title": "LeanForge LMS",
+        "text": "Open-source платформа для обучения. На ней работает моя онлайн-школа."
+      }
+    },
+    {
+      "id": "kangame",
+      "accent": "#a8d48a",
+      "tech": ["Python", "Vue", "PostgreSQL"],
+      "en": {
+        "title": "KanGame",
+        "text": "Kanban simulation game with a demo mode. An AI agent can play it too."
+      },
+      "ru": {
+        "title": "KanGame",
+        "text": "Игра-симулятор Kanban с демо-режимом. Играть может и ИИ-агент."
+      }
+    },
+    {
+      "id": "lean-project-simulator",
+      "accent": "#f0a07c",
+      "tech": ["Python", "Vue", "PostgreSQL"],
+      "en": {
+        "title": "LeanProjectSimulator",
+        "text": "Business game about running a project: cost, schedule, quality and motivation."
+      },
+      "ru": {
+        "title": "LeanProjectSimulator",
+        "text": "Бизнес-игра про управление проектом: бюджет, сроки, качество и мотивация."
+      }
+    },
+    {
+      "id": "boardly",
+      "accent": "#8eb6e8",
+      "tech": ["Python", "Vue", "Telegram"],
+      "en": {
+        "title": "Boardly",
+        "text": "Personal Kanban board on the web and in Telegram, with daily reminders."
+      },
+      "ru": {
+        "title": "Boardly",
+        "text": "Личная Kanban-доска в браузере и Telegram с ежедневными напоминаниями."
+      }
+    },
+    {
+      "id": "horizon",
+      "accent": "#7dcec4",
+      "tech": ["Python", "Vue"],
+      "en": {
+        "title": "Horizon",
+        "text": "Gantt chart for roadmaps that shows whether the plan fits your team."
+      },
+      "ru": {
+        "title": "Horizon",
+        "text": "Диаграмма Ганта для роадмапов: видно, хватит ли людей на весь план."
+      }
+    },
+    {
+      "id": "pmi-moscow-club",
+      "accent": "#e7b4c8",
+      "tech": ["Python", "Django", "Vue"],
+      "en": {
+        "title": "PMI Moscow Club",
+        "text": "Private community for project managers, built on a fork of vas3k.club."
+      },
+      "ru": {
+        "title": "PMI Moscow Club",
+        "text": "Закрытое сообщество руководителей проектов на основе форка vas3k.club."
+      }
+    }
+  ]
+}
